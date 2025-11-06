@@ -1,0 +1,10 @@
+__pycache__
+*.pyc
+*.gguf
+*.bin
+*.pt
+*.log
+.env
+.DS_Store
+*.wav
+*.mp4
